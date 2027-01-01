@@ -36,7 +36,7 @@ Download the latest tested version here:
 ---
 
 Download the latest Pre-realese  version here:
-👉 **[Pre-Release V-1.3.0](https://github.com/TjaloINC/Game-Gurdian-Hack/releases/tag/1.3.0
+👉 **[Pre-Release V-1.4.0-Speed Only](https://github.com/TjaloINC/Game-Gurdian-Hack/releases/tag/1.4.0-Speed
 )**
 ---
 
